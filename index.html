@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>通信知识问答主页</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">通信AI助学</div>
+      <nav class="top-nav">
+        <a href="#hero">首页</a>
+        <a href="#features">功能</a>
+        <a href="#courses">课程导航</a>
+        <a href="#about">关于</a>
+        <a href="#footer">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero-section">
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">通信专业智能问答</p>
+          <h1>让《通信原理》《信号与系统》不再难懂</h1>
+          <p>输入问题，快速获得图文解释、核心概念与相关例题，帮助通信专业本科生与研究生高效复习。</p>
+          <div class="search-card">
+            <input id="question-input" type="text" placeholder="例如：什么是AM调制？" aria-label="输入问题" />
+            <button id="ask-button" type="button">立即提问</button>
+          </div>
+          <div class="hero-actions">
+            <button id="expand-button" type="button">查看项目说明</button>
+          </div>
+          <div id="expand-info" class="expand-info hidden">
+            <p>这是一个面向通信专业学生的智能问答主页，优先覆盖《通信原理》和《信号与系统》两门主干课程，帮助用户快速获得图文解释与相关例题。</p>
+          </div>
+          <div class="hot-tags">
+            <span class="tag">热门：#奈奎斯特采样定理</span>
+            <span class="tag">#OFDM</span>
+            <span class="tag">#频谱搬移</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="wave-graphic">信号波形</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features-section">
+      <div class="container section-header">
+        <h2>核心功能</h2>
+        <p>主页围绕问答入口、课程导航、热门问题和知识关联四大模块展开。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>智能问答</h3>
+          <p>自然语言提问，快速得到专业解释与公式说明。</p>
+        </article>
+        <article class="feature-card">
+          <h3>课程导航</h3>
+          <p>直接进入《通信原理》和《信号与系统》核心知识板块。</p>
+        </article>
+        <article class="feature-card">
+          <h3>热门问答</h3>
+          <p>展示常见问题与高频考点，帮助用户快速抓住重点。</p>
+        </article>
+        <article class="feature-card">
+          <h3>知识关联</h3>
+          <p>自动推荐相关概念，帮助建立完整知识体系。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="courses" class="courses-section">
+      <div class="container section-header">
+        <h2>核心课程导航</h2>
+        <p>优先覆盖两门主干课程，减少范围，提高可落地性。</p>
+      </div>
+      <div class="course-grid">
+        <article class="course-card">
+          <h3>通信原理</h3>
+          <ul>
+            <li>调制解调</li>
+            <li>频谱特性</li>
+            <li>滤波与噪声</li>
+          </ul>
+        </article>
+        <article class="course-card">
+          <h3>信号与系统</h3>
+          <ul>
+            <li>傅里叶变换</li>
+            <li>采样定理</li>
+            <li>系统响应</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="container section-header">
+        <h2>关于我们</h2>
+        <p>我们是面向通信专业学生的项目团队，希望通过智能问答降低教材理解门槛。</p>
+      </div>
+      <div class="about-cards">
+        <div class="about-card">
+          <h3>目标用户</h3>
+          <p>通信专业本科生与研究生，尤其是正在学习《通信原理》和《信号与系统》的同学。</p>
+        </div>
+        <div class="about-card">
+          <h3>价值主张</h3>
+          <p>从“翻书难找”到“提问即得”，让复习更高效、更直观。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h3>联系与反馈</h3>
+        <p>项目团队：敖亚运 / 姜祯蕊 / 杨森 / 孙世珺</p>
+      </div>
+      <div>
+        <p>Email：team@example.com</p>
+        <p>课程项目主页演示用</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
